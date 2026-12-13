@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RemoteAppManager.Core/RemoteAppManager.Core.csproj" />
+    <Project Path="src/RemoteAppManager.Web/RemoteAppManager.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RemoteAppManager.Tests/RemoteAppManager.Tests.csproj" />
+  </Folder>
+</Solution>

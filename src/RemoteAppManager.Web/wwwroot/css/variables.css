@@ -1,0 +1,22 @@
+:root {
+  /* Typography */
+  --font-primary:ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+
+  /* Palette */
+  --color-1:#F2F2F2;
+  --color-2:#000000;
+  --color-3:#A1A1AA;
+  --color-4:#0C0A09;
+  --color-5:#FAFAFA;
+  --color-6:#262626;
+  --color-7:#052E16;
+  --color-8:#22C55E;
+  --color-9:#27272A;
+
+  /* Radii */
+  --radius-1:9999px;
+
+  /* Shadows */
+  --shadow-1:rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px;
+  --shadow-2:rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+}
